@@ -1,0 +1,36 @@
+{
+  "name": "wechat-tennis-booking",
+  "version": "0.1.0",
+  "description": "微信网球场地自动预约助手 - Auto-book tennis courts via WeChat mini-app",
+  "type": "module",
+  "bin": {
+    "wtb": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "test": "node --loader tsx src/cli.ts courts --date tomorrow"
+  },
+  "keywords": [
+    "tennis",
+    "booking",
+    "automation",
+    "wechat"
+  ],
+  "author": "xiaopengs",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.42.0",
+    "yaml": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

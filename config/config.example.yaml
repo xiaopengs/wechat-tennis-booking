@@ -1,0 +1,33 @@
+# 微信网球场地预约配置模板
+# 复制到 config.yaml 并填写实际值
+
+# 账号配置（可配置多个）
+accounts:
+  - name: "深圳体育中心"
+    venueId: "102549"        # 场馆ID (URL path 中的 ID)
+    salesItemId: "100704"    # 场地项目ID (salesItemId 参数)
+    # cookie: ""              # 预约阶段需要，留空先查场地
+
+# 预约目标配置
+targets:
+  - accountRef: "深圳体育中心"
+    dates:
+      - "tomorrow"           # 支持 tomorrow, today 或 YYYY-MM-DD
+    timeSlots:
+      - "09:00-10:00"
+      - "10:00-11:00"
+      - "14:00-15:00"
+      - "15:00-16:00"
+    courts:
+      # - "1号场"            # 偏好场地，留空表示不挑
+    maxPrice: 80              # 价格上限（元）
+
+# 通知配置
+notifications:
+  type: "serverchan"         # serverchan 或 feishu
+  webhook: ""                 # Server酱 SendKey 或飞书 Webhook URL
+
+# 轮询配置
+polling:
+  intervalSeconds: 3          # 查询间隔（秒），不要太短避免被封
+  waitlistCheckInterval: 30   # 候补检查间隔（秒）

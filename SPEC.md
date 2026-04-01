@@ -398,9 +398,9 @@ wtb account --list                 # 列出所有账号
 - 查询接口：无需登录即可访问
 
 **交付物：**
-- [ ] `wtb courts --date 2026-04-03` 查看某天场地列表
-- [ ] `wtb watch --date tomorrow` 蹲守模式，发现空场立即通知
-- [ ] 微信通知（Server酱）接入
+- [x] `wtb courts --date 2026-04-03` 查看某天场地列表
+- [x] `wtb watch --date tomorrow` 蹲守模式，发现空场立即通知
+- [x] 微信通知（Server酱）接入
 
 ### Phase 2：自动预约
 
