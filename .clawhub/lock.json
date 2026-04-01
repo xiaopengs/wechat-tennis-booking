@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": {
+    "bayclub-gateway-booking": {
+      "version": "1.0.0",
+      "installedAt": 1775018885378
+    },
+    "wechat-mp-cn": {
+      "version": "1.0.0",
+      "installedAt": 1775019061662
+    }
+  }
+}
